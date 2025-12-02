@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+pydantic-settings
+email-validator
+requests
+sqlalchemy 
+psycopg2-binary 
+sqlalchemy-utils
+alembic
+python-jose[cryptography]
+passlib[bcrypt]
+pytest
+pytest-asyncio
+httpx
+PyMuPDF
